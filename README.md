@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0071-simplify-path](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0125-valid-palindrome) |
 | [0383-ransom-note](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0412-fizz-buzz) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0071-simplify-path) |
 | [0234-palindrome-linked-list](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0445-add-two-numbers-ii) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
