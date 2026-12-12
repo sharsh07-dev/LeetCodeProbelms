@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0002-add-two-numbers](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0009-palindrome-number) |
+| [0043-multiply-strings](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0043-multiply-strings) |
 | [0202-happy-number](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0412-fizz-buzz) |
 | [0445-add-two-numbers-ii](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0445-add-two-numbers-ii) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0038-count-and-say](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0038-count-and-say) |
+| [0043-multiply-strings](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0043-multiply-strings) |
 | [0071-simplify-path](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0125-valid-palindrome) |
 | [0383-ransom-note](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0383-ransom-note) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0043-multiply-strings) |
 | [0412-fizz-buzz](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0412-fizz-buzz) |
 ## Stack
 |  |
