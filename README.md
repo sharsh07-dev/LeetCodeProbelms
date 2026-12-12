@@ -195,4 +195,20 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0089-gray-code) |
+## Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0104-maximum-depth-of-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0104-maximum-depth-of-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0104-maximum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
