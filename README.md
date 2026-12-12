@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0009-palindrome-number](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0069-sqrtx) |
+| [0089-gray-code](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0089-gray-code) |
 | [0202-happy-number](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0412-fizz-buzz) |
 | [0445-add-two-numbers-ii](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0445-add-two-numbers-ii) |
@@ -186,4 +187,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0069-sqrtx) |
+## Backtracking
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0089-gray-code) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
