@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0033-search-in-rotated-sorted-array](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0162-find-peak-element) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0002-add-two-numbers](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0043-multiply-strings) |
+| [0069-sqrtx](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0412-fizz-buzz) |
 | [0445-add-two-numbers-ii](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0445-add-two-numbers-ii) |
@@ -180,4 +182,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [0234-palindrome-linked-list](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0445-add-two-numbers-ii) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
