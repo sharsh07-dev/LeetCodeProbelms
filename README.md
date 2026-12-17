@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0049-group-anagrams](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0073-set-matrix-zeroes) |
+| [0078-subsets](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -194,10 +195,12 @@ A collection of LeetCode questions to ace the coding interview!
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0089-gray-code) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0089-gray-code) |
 ## Tree
 |  |
