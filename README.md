@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0209-minimum-size-subarray-sum) |
 | [0228-summary-ranges](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0228-summary-ranges) |
+| [0284-peeking-iterator](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0284-peeking-iterator) |
 | [0523-continuous-subarray-sum](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0523-continuous-subarray-sum) |
 | [0875-koko-eating-bananas](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0875-koko-eating-bananas) |
 | [1470-shuffle-the-array](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/1470-shuffle-the-array) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Design
 |  |
 | ------- |
+| [0284-peeking-iterator](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0284-peeking-iterator) |
 | [0707-design-linked-list](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0707-design-linked-list) |
 ## Recursion
 |  |
@@ -221,4 +223,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0104-maximum-depth-of-binary-tree) |
+## Iterator
+|  |
+| ------- |
+| [0284-peeking-iterator](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0284-peeking-iterator) |
 <!---LeetCode Topics End-->
