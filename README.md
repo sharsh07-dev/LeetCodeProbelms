@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0162-find-peak-element](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0875-koko-eating-bananas) |
 ## Hash Table
 |  |
@@ -227,4 +228,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0284-peeking-iterator](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0284-peeking-iterator) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sharsh07-dev/LeetCodeProbelms/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
